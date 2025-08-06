@@ -1,0 +1,48 @@
+.services {
+    padding: 50px 50px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.services h1 {
+    font-size: 60px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    background: linear-gradient(to right, #c72092, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.services h1 span {
+    font-weight: bold;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    width: 300px;
+    text-align: center;
+}
+
+.service-box i {
+    font-size: 50px;
+    color: orange;
+    margin-bottom: 20px;
+}
+
+.service-box h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.service-box p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.5;
+}

@@ -1,0 +1,125 @@
+#about {
+    position: relative;
+    margin-top: 30px;
+  }
+  
+
+.about {
+    width: 100%;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.about h1 {
+    font-size: 60px;
+    margin-top: 250px;
+    margin-bottom: 30px;
+    background: linear-gradient(to right, #c72092, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+}
+
+.about_main {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 50px;  /* Space between elements */
+    max-width: 90%;  /* Restrict width */
+    margin: auto; /* Center the section */
+    padding: 0; /* Add space from the sides */
+}
+
+.about_text {
+    max-width: 1500px;
+    padding: 25px 30px;
+    border: 2px solid #c72092;
+    border-radius: 8px;
+    box-shadow: 0 0 8px #c72092;
+    text-align: left; /* Align text to the left */
+    font-size: 18px;
+    background: white;
+}
+
+
+/* Shop Now Button */
+.about_btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 10px 25px;
+    border: 2px solid #c72092;
+    text-decoration: none;
+    box-shadow: 0 0 8px #c72092;
+    transition: 0.5s;
+    font-size: 18px;
+    color: black;
+    background: none;
+    border-radius: 20px;
+}
+
+.about_btn:hover {
+    background: #c72092;
+    color: white;
+}
+
+/* Mobile responsiveness for the .about section */
+@media (max-width: 768px) {
+    #about {
+        margin-top: 20px;
+    }
+
+    .about {
+        padding: 80px 20px;
+    }
+
+    .about h1 {
+        font-size: 45px;
+        margin-top: 150px;
+        margin-bottom: 20px;
+    }
+
+    .about_main {
+        flex-direction: column; /* Stack the content vertically */
+        gap: 30px; /* Reduce gap between elements */
+        padding: 0 20px; /* Add some padding to avoid content touching the edges */
+    }
+
+    .about_text {
+        max-width: 100%;
+        font-size: 16px; /* Adjust font size for readability */
+        padding: 20px;
+        border: 1px solid #c72092;
+    }
+
+    .about_btn {
+        font-size: 16px;
+        padding: 8px 20px;
+        border-radius: 18px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+    .about h1 {
+        font-size: 35px;
+        margin-top: 20px;
+        margin-bottom: 15px;
+    }
+
+    .about_main {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 15px; /* Ensure content is not too close to the edges */
+    }
+
+    .about_text {
+        font-size: 14px; /* Make text smaller for readability on small screens */
+        padding: 15px;
+    }
+
+    .about_btn {
+        font-size: 14px;
+        padding: 8px 18px;
+        border-radius: 15px;
+    }
+}

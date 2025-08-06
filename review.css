@@ -1,0 +1,120 @@
+.reviews {
+    padding: 20px 50px 50px;
+    background-color: #fff;
+}
+
+.reviews h1 {
+    font-size: 60px;
+    text-align: center;
+    
+    margin-bottom: 30px;
+    background: linear-gradient(to right, #c72092, #6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+}
+
+.review-box {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.review-card {
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    padding: 20px;
+    width: 350px;
+    border-radius: 12px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 👇 Make name, profile and stars aligned */
+.review-card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-card h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.review-card .stars {
+    color: orange;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+/* This flexes image + name + stars in 1 row */
+.review-card > img,
+.review-card > h2,
+.review-card > .stars {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Use flex for alignment */
+.review-card-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.review-card-top h2 {
+    margin: 0;
+}
+
+.review-card-top .stars {
+    margin: 4px 0 0;
+}
+
+
+@media (max-width: 768px) {
+    .reviews {
+        padding: 20px 20px 40px;
+    }
+
+    .reviews h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .review-box {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .review-card {
+        width: 100%;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .review-card img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .review-card h2 {
+        font-size: 16px;
+    }
+
+    .review-card .stars {
+        font-size: 14px;
+    }
+
+    .review-card-top {
+        gap: 10px;
+    }
+}
